@@ -3,7 +3,7 @@
     "currency": "USD",
     "timezone": "Asia/Dubai",
     "timezone_label": "Abu Dhabi time",
-    "updated_at": "2026-11-29T01:57:21+04:00",
+    "updated_at": "2026-11-30T01:57:40+04:00",
     "notes": [
       "Space X shares (9.27 total) are all priced using SPCX. This is an assumption; it is not SpaceX private stock. 5 shares are at IBKR and 4.27 are at another broker.",
       "Franklin money market fund uses the live IBKR unit count and a true cost basis of $10,000.",
