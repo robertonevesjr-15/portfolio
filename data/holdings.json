@@ -15,8 +15,8 @@
     "unpriced": [],
     "totals": {
       "stocks_funds": 29087.47,
-      "cash": 2398.0,
-      "grand_total": 31485.47,
+      "cash": 995.0,
+      "grand_total": 30082.47,
       "pnl_known_cost": -181.19,
       "cost_known": 17813.23
     }
@@ -618,7 +618,7 @@
       "name": "ADCB USD",
       "broker": "ADCB",
       "type": "cash",
-      "value": 622.0,
+      "value": 0.0,
       "currency": "USD",
       "source": "Master list (not repriced)"
     },
@@ -627,7 +627,7 @@
       "name": "IBKR HSBC",
       "broker": "IBKR HSBC",
       "type": "cash",
-      "value": 781.0,
+      "value": 0.0,
       "currency": "USD",
       "source": "Master list (not repriced)"
     },
