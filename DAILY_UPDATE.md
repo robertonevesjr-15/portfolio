@@ -42,7 +42,7 @@ Do not put this project in a folder named `build`, `dist`, `out`, `coverage`, or
 
 - **Franklin money market fund** (IBKR contract `340336776`, exchange `FUNDSERV`, ticker `FRANKLIN` in our files): always use the **live IBKR unit count**. The cost basis is always **$10,000** total, not the average cost IBKR displays. P&L = market value − $10,000.
 - **Space X**: the consolidated total is 9.27 shares (5 at IBKR, 4.27 at another broker). Price **every** SpaceX share as **SPCX** (contract `890493863` @ `SMART`). SPCX is SpaceX's real listed stock (listed June 2026), not an assumption; do not add any assumption or not-SpaceX-private-stock note.
-- **Other-broker lots** (broker = `Other broker`) and **cash lines** come from the master list and live in `data/holdings.json`. Do not delete them. Do not change their quantities or cash amounts unless the owner has given a new figure. Reprice other-broker tickers when IBKR can quote them.
+- **Other-broker lots** (broker = `Other broker`) and **cash lines** come from the master list and live in `data/holdings.json`. Do not delete them unless the owner says a lot was sold. Do not change their quantities or cash amounts unless the owner has given a new figure. Reprice other-broker tickers when IBKR can quote them.
 - **IBKR lots** (broker = `IBKR`) follow live `get_account_positions`. If a position disappears from IBKR, drop that IBKR lot (keep any other-broker lot of the same ticker). If a new IBKR position appears, add it.
 - **P&L** is only computed where cost is known (IBKR lots, including Franklin at $10,000, plus other-broker lots whose `cost_total` is stored). Some other-broker lots (IXC, XLP, XLV, VTV, SDY, DGRO, SCHB, VYM, and the SpaceX/SPCX lot at $135.00/share) have an owner-provided average cost: keep their `avg_cost` / `cost_total` as stored and never clear them. Other other-broker lots have no cost and no P&L. `update_holdings.py` recomputes `pnl` = value − `cost_total` for every lot with a stored cost, and `pnl_known_cost` / `cost_known` include all such lots.
 - Cash is not a market price. Leave the four cash lines as stored: ADCB USD, IBKR HSBC, IBKR USA, Kraken.
@@ -68,7 +68,7 @@ Use it to:
 - Set Franklin `shares` from contract `340336776` and force `cost_total` to `10000`.
 - Discover new IBKR tickers.
 
-Do not use IBKR quantities to change other-broker lots. Example: if IBKR shows 5 TSLA and the file has 1.37 TSLA at "Other broker", leave the 1.37 as is.
+Do not use IBKR quantities to change other-broker lots. The 1.37-share TSLA lot at "Other broker" was sold by the owner on 16 December 2026 and removed; do not re-add it. The IBKR TSLA lot (5 shares) stays.
 
 ### 2. Fetch today's prices
 

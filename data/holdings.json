@@ -14,9 +14,9 @@
     ],
     "unpriced": [],
     "totals": {
-      "stocks_funds": 28970.55,
+      "stocks_funds": 28467.8,
       "cash": 995.0,
-      "grand_total": 29965.55,
+      "grand_total": 29462.8,
       "pnl_known_cost": -109.62,
       "cost_known": 24359.54
     }
@@ -456,25 +456,6 @@
       "price_is_close": false,
       "price_ts": "2026-12-16T00:59:46+04:00",
       "contract_id": 319359474,
-      "exchange": "SMART",
-      "notes": "Held at another broker; cost basis is not known."
-    },
-    {
-      "id": "TSLA-Otherbroker",
-      "ticker": "TSLA",
-      "name": "Tesla Inc",
-      "broker": "Other broker",
-      "type": "holding",
-      "shares": 1.37,
-      "avg_cost": null,
-      "cost_total": null,
-      "price": 366.97,
-      "value": 502.75,
-      "pnl": null,
-      "price_source": "IBKR last",
-      "price_is_close": false,
-      "price_ts": "2026-12-16T01:53:39+04:00",
-      "contract_id": 76792991,
       "exchange": "SMART",
       "notes": "Held at another broker; cost basis is not known."
     },
