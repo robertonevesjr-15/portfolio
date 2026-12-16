@@ -198,7 +198,7 @@ def recompute_lot_value(holding: dict) -> None:
 
 def display_name_for(ticker: str, contracts: dict, fallback: str) -> str:
     if ticker == "SPCX":
-        return "Space X (priced as SPCX)"
+        return "SpaceX"
     if ticker == FRANKLIN_TICKER:
         return "Franklin U.S. Dollar Short-Term Money Market A (USD) Inc"
     info = (contracts.get("tickers") or {}).get(ticker) or {}
@@ -220,7 +220,7 @@ def make_ibkr_lot(ticker: str, pos: dict, contracts: dict, quotes_by_id: dict, u
         cost_total = r2(shares * float(avg_cost)) if avg_cost is not None else None
         notes = ""
         if ticker == "SPCX":
-            notes = "ASSUMPTION: priced as SPCX. This is not SpaceX private stock."
+            notes = ""
     holding = {
         "id": f"{ticker}-IBKR",
         "ticker": ticker,
