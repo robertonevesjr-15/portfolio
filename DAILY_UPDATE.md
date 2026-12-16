@@ -44,7 +44,7 @@ Do not put this project in a folder named `build`, `dist`, `out`, `coverage`, or
 - **Space X**: the consolidated total is 9.27 shares (5 at IBKR, 4.27 at another broker). Price **every** Space X share as **SPCX** (contract `890493863` @ `SMART`). This is an assumption; it is not SpaceX private stock. Keep the note on the page.
 - **Other-broker lots** (broker = `Other broker`) and **cash lines** come from the master list and live in `data/holdings.json`. Do not delete them. Do not change their quantities or cash amounts unless the owner has given a new figure. Reprice other-broker tickers when IBKR can quote them.
 - **IBKR lots** (broker = `IBKR`) follow live `get_account_positions`. If a position disappears from IBKR, drop that IBKR lot (keep any other-broker lot of the same ticker). If a new IBKR position appears, add it.
-- **P&L** is only computed where cost is known (IBKR lots, including Franklin at $10,000). Other-broker lots have no cost and no P&L.
+- **P&L** is only computed where cost is known (IBKR lots, including Franklin at $10,000, plus other-broker lots whose `cost_total` is stored). Some other-broker lots (IXC, XLP, XLV, VTV, SDY, DGRO, SCHB, VYM) have an owner-provided average cost: keep their `avg_cost` / `cost_total` as stored and never clear them. Other other-broker lots have no cost and no P&L. `update_holdings.py` recomputes `pnl` = value − `cost_total` for every lot with a stored cost, and `pnl_known_cost` / `cost_known` include all such lots.
 - Cash is not a market price. Leave the four cash lines as stored: ADCB USD, IBKR HSBC, IBKR USA, Kraken.
 - The page is **public** and has **no password**. Keep `<meta name="robots" content="noindex">`. Do not add the owner's full legal name to the page.
 

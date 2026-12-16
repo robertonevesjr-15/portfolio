@@ -8,8 +8,8 @@
       "Space X shares (9.27 total) are all priced using SPCX. This is an assumption; it is not SpaceX private stock. 5 shares are at IBKR and 4.27 are at another broker.",
       "Franklin money market fund uses the live IBKR unit count and a true cost basis of $10,000.",
       "Cash balances come from the master list and are not repriced daily.",
-      "Holdings not at IBKR are labeled Other broker. Their cost basis is not known, so they have no P&L.",
-      "P&L is shown only where cost is known (IBKR lots, including the Franklin fund at $10,000).",
+      "Holdings not at IBKR are labeled Other broker. Cost basis is known for IXC, XLP, XLV, VTV, SDY, DGRO, SCHB and VYM (owner's average cost); the other Other-broker lots have no known cost and no P&L.",
+      "P&L is shown only where cost is known (IBKR lots, including the Franklin fund at $10,000, and Other-broker lots with a known cost).",
       "This page is public. Anyone with the link can see these holdings."
     ],
     "unpriced": [],
@@ -17,8 +17,8 @@
       "stocks_funds": 28970.55,
       "cash": 995.0,
       "grand_total": 29965.55,
-      "pnl_known_cost": -191.16,
-      "cost_known": 17813.23
+      "pnl_known_cost": -168.8,
+      "cost_known": 23783.09
     }
   },
   "holdings": [
@@ -333,17 +333,17 @@
       "broker": "Other broker",
       "type": "holding",
       "shares": 5,
-      "avg_cost": null,
-      "cost_total": null,
+      "avg_cost": 73.92,
+      "cost_total": 369.6,
       "price": 75.55,
       "value": 377.75,
-      "pnl": null,
+      "pnl": 8.15,
       "price_source": "IBKR last",
       "price_is_close": false,
       "price_ts": "2026-12-16T01:16:16+04:00",
       "contract_id": 155518915,
       "exchange": "SMART",
-      "notes": "Held at another broker; cost basis is not known."
+      "notes": "Held at another broker; cost basis is the owner's average cost."
     },
     {
       "id": "IAU-Otherbroker",
@@ -371,17 +371,17 @@
       "broker": "Other broker",
       "type": "holding",
       "shares": 4,
-      "avg_cost": null,
-      "cost_total": null,
+      "avg_cost": 50.34,
+      "cost_total": 201.36,
       "price": 51.39,
       "value": 205.56,
-      "pnl": null,
+      "pnl": 4.2,
       "price_source": "IBKR last",
       "price_is_close": false,
       "price_ts": "2026-12-16T00:51:54+04:00",
       "contract_id": 13832153,
       "exchange": "SMART",
-      "notes": "Held at another broker; cost basis is not known."
+      "notes": "Held at another broker; cost basis is the owner's average cost."
     },
     {
       "id": "SCHB-Otherbroker",
@@ -390,17 +390,17 @@
       "broker": "Other broker",
       "type": "holding",
       "shares": 10,
-      "avg_cost": null,
-      "cost_total": null,
+      "avg_cost": 28.87,
+      "cost_total": 288.7,
       "price": 26.53,
       "value": 265.3,
-      "pnl": null,
+      "pnl": -23.4,
       "price_source": "IBKR last",
       "price_is_close": false,
       "price_ts": "2026-12-16T01:16:20+04:00",
       "contract_id": 70083650,
       "exchange": "SMART",
-      "notes": "Held at another broker; cost basis is not known."
+      "notes": "Held at another broker; cost basis is the owner's average cost."
     },
     {
       "id": "SDY-Otherbroker",
@@ -409,17 +409,17 @@
       "broker": "Other broker",
       "type": "holding",
       "shares": 2,
-      "avg_cost": null,
-      "cost_total": null,
+      "avg_cost": 148.36,
+      "cost_total": 296.72,
       "price": 154.85,
       "value": 309.7,
-      "pnl": null,
+      "pnl": 12.98,
       "price_source": "IBKR last",
       "price_is_close": false,
       "price_ts": "2026-12-16T00:56:55+04:00",
       "contract_id": 45540807,
       "exchange": "SMART",
-      "notes": "Held at another broker; cost basis is not known."
+      "notes": "Held at another broker; cost basis is the owner's average cost."
     },
     {
       "id": "SPCX-Otherbroker",
@@ -523,17 +523,17 @@
       "broker": "Other broker",
       "type": "holding",
       "shares": 1,
-      "avg_cost": null,
-      "cost_total": null,
+      "avg_cost": 199.9,
+      "cost_total": 199.9,
       "price": 212.48,
       "value": 212.48,
-      "pnl": null,
+      "pnl": 12.58,
       "price_source": "IBKR last",
       "price_is_close": false,
       "price_ts": "2026-12-16T00:59:49+04:00",
       "contract_id": 27638093,
       "exchange": "SMART",
-      "notes": "Held at another broker; cost basis is not known."
+      "notes": "Held at another broker; cost basis is the owner's average cost."
     },
     {
       "id": "VWO-Otherbroker",
@@ -561,17 +561,17 @@
       "broker": "Other broker",
       "type": "holding",
       "shares": 2,
-      "avg_cost": null,
-      "cost_total": null,
+      "avg_cost": 157.34,
+      "cost_total": 314.68,
       "price": 152.58,
       "value": 305.16,
-      "pnl": null,
+      "pnl": -9.52,
       "price_source": "IBKR last",
       "price_is_close": false,
       "price_ts": "2026-12-16T00:59:51+04:00",
       "contract_id": 41647036,
       "exchange": "SMART",
-      "notes": "Held at another broker; cost basis is not known."
+      "notes": "Held at another broker; cost basis is the owner's average cost."
     },
     {
       "id": "XLP-Otherbroker",
@@ -580,17 +580,17 @@
       "broker": "Other broker",
       "type": "holding",
       "shares": 25,
-      "avg_cost": null,
-      "cost_total": null,
+      "avg_cost": 87.74,
+      "cost_total": 2193.5,
       "price": 88.07000000000001,
       "value": 2201.75,
-      "pnl": null,
+      "pnl": 8.25,
       "price_source": "IBKR last",
       "price_is_close": false,
       "price_ts": "2026-12-16T01:44:11+04:00",
       "contract_id": 4215210,
       "exchange": "SMART",
-      "notes": "Held at another broker; cost basis is not known."
+      "notes": "Held at another broker; cost basis is the owner's average cost."
     },
     {
       "id": "XLV-Otherbroker",
@@ -599,17 +599,17 @@
       "broker": "Other broker",
       "type": "holding",
       "shares": 12,
-      "avg_cost": null,
-      "cost_total": null,
+      "avg_cost": 175.45,
+      "cost_total": 2105.4,
       "price": 176.21,
       "value": 2114.52,
-      "pnl": null,
+      "pnl": 9.12,
       "price_source": "IBKR last",
       "price_is_close": false,
       "price_ts": "2026-12-16T01:49:04+04:00",
       "contract_id": 4215205,
       "exchange": "SMART",
-      "notes": "Held at another broker; cost basis is not known."
+      "notes": "Held at another broker; cost basis is the owner's average cost."
     }
   ],
   "cash": [

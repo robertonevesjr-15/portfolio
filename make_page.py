@@ -535,7 +535,7 @@ footer {{ color: #666; font-size: 12px; line-height: 1.5; margin-top: 8px; }}
     <div class="metric">
       <div class="label">Known-cost return</div>
       <div class="val {pnl_class}">{pnl_pct}</div>
-      <div class="hint">Other-broker lots have no cost</div>
+      <div class="hint">Lots without a known cost are excluded</div>
     </div>
   </div>
 
